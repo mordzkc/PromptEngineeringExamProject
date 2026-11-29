@@ -2,7 +2,7 @@
 Model configuration for LMS Assist.
 
 Default provider: Ollama local models via OpenAI-compatible API
-  (set LMS_PROVIDER=gemini and GEMINI_MODEL=gemini-4-hydrogen to switch back).
+  using locally installed model: gemma2:9b
 
 Usage in notebooks:
     from llm_config import get_client, MODEL, PROVIDER, chat
@@ -22,8 +22,8 @@ PROVIDER = os.environ.get("LMS_PROVIDER", "ollama").lower()
 # Primary Gemini model (used when LMS_PROVIDER=gemini)
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-4-hydrogen")
 
-# Ollama model (must be pulled locally: ollama pull llama3.2)
-OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", "llama3.2")
+# Local Ollama model from `ollama list`
+OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", "gemma2:9b")
 OLLAMA_BASE = os.environ.get("OLLAMA_BASE", "http://localhost:11434/v1")
 
 # OpenAI fallback (only if you explicitly switch)
@@ -41,7 +41,7 @@ _CLIENT = None
 
 def get_client():
     """
-    Return a cached OpenAI-compatible client with a reasonable timeout.
+    Return a cached OpenAI-compatible client.
 
     - ollama: local OpenAI-compatible server (no API key required)
     - gemini: Google AI Studio OpenAI-compatible endpoint
