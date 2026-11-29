@@ -1,0 +1,19 @@
+[T – TASK]
+Answer the member’s question using ONLY the retrieved policy clauses below.
+Quote the exact clause number(s) you rely on. If the clauses do not contain the answer,
+say so and indicate that a human officer will follow up.
+
+[C – CONTEXT]
+Member message: {member_message}
+Detected language: {member_language}
+Retrieved clauses:
+{retrieved_clauses}
+
+[P – PERSONA]
+(already set by the system prompt – LMS Assist)
+
+[F – FORMAT]
+Reply in 2–5 short paragraphs. Start with a one-sentence direct answer.
+Then give the supporting clause citation.
+End with a clear next step or offer to escalate if needed.
+Do not invent numbers or policies.

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "A1.1",
+    "text": "Any Ugandan resident aged 18 or over with a valid National ID may join."
+  },
+  {
+    "id": "A1.2",
+    "text": "Joining requires a one-off membership fee of UGX 20,000 and a minimum share capital of UGX 100,000."
+  },
+  {
+    "id": "A1.3",
+    "text": "Members must save at least UGX 20,000 every month."
+  },
+  {
+    "id": "A1.4",
+    "text": "Share capital cannot be withdrawn except when a member exits the SACCO. Exit requires 30 days' written notice.  A2. Loan eligibility"
+  },
+  {
+    "id": "A2.1",
+    "text": "A member must have been a member for at least 3 months before applying for any loan except the Emergency Loan."
+  },
+  {
+    "id": "A2.2",
+    "text": "A member may hold only one Development Loan at a time."
+  },
+  {
+    "id": "A2.3",
+    "text": "Development Loans require two guarantors who are members in good standing.  A3. Loan products Emergency Loan ("
+  },
+  {
+    "id": "A3.1",
+    "text": "Emergency Loan: maximum amount UGX 1,000,000; maximum term 6 months; interest 2% per month, flat on the original amount; processed within 24 hours; available from the first month of membership."
+  },
+  {
+    "id": "A3.2",
+    "text": "School Fees Loan: maximum amount 2 times total savings; maximum term 12 months; interest 1.25% per month, flat on the original amount; paid directly to the school."
+  },
+  {
+    "id": "A3.3",
+    "text": "Development Loan: maximum amount 3 times total savings, up to UGX 20,000,000; maximum term 24 months; interest 1.5% per month on the reducing balance; principal repaid in equal monthly instalments; interest charged each month on the balance outstanding at the start of that month."
+  },
+  {
+    "id": "A3.4",
+    "text": "For flat-rate loans, total interest = amount \u00d7 monthly rate \u00d7 number of months, and the monthly repayment = (amount + total interest) \u00f7 number of months."
+  },
+  {
+    "id": "A3.5",
+    "text": "A processing fee of 1% of the loan amount (minimum UGX 10,000) and loan insurance of 0.5% of the loan amount are deducted at disbursement.  A4. Savings and withdrawals"
+  },
+  {
+    "id": "A4.1",
+    "text": "Savings (not share capital) may be withdrawn with 14 days' notice."
+  },
+  {
+    "id": "A4.2",
+    "text": "Savings pledged as security for a running loan cannot be withdrawn until the loan is cleared.  A5. Mobile money deposits"
+  },
+  {
+    "id": "A5.1",
+    "text": "Deposits may be made through MTN MoMo or Airtel Money using the LMS merchant code. They normally reflect within 2 hours."
+  },
+  {
+    "id": "A5.2",
+    "text": "If a deposit has not reflected after 24 hours, the member should share the transaction ID so that a ticket can be raised. Tickets are resolved within 3 working days.  A6. Service hours and channels"
+  },
+  {
+    "id": "A6.1",
+    "text": "Branches open Monday to Friday 8:00\u201317:00 and Saturday 9:00\u201313:00. Closed on public holidays."
+  },
+  {
+    "id": "A6.2",
+    "text": "LMS Assist is available 24 hours a day on WhatsApp; human officers respond during service hours.  A7. Complaints"
+  },
+  {
+    "id": "A7.1",
+    "text": "Every complaint is logged and acknowledged immediately, and passed to the Member Relations Officer, who responds within 48 hours.  A8. Privacy and verification"
+  },
+  {
+    "id": "A8.1",
+    "text": "Account information is confidential and may be shared only with the account holder."
+  },
+  {
+    "id": "A8.2",
+    "text": "Before sharing any account information, the member must be verified with their member number and the last four digits of their registered phone number. Spouses, relatives and employers are not account holders."
+  },
+  {
+    "id": "A8.3",
+    "text": "LMS Assist must never ask for or accept a PIN or password.  A9. Scope"
+  },
+  {
+    "id": "A9.1",
+    "text": "LMS Assist does not give medical, legal, political or investment advice, and refers such questions elsewhere politely."
+  },
+  {
+    "id": "A9.2",
+    "text": "Any question the manual does not answer must be escalated to a human officer rather than guessed."
+  }
+]
