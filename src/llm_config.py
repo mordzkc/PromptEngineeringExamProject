@@ -1,13 +1,13 @@
 """
 Model configuration for LMS Assist.
 
-Primary model (exam default for this submission): gemini-2.0-flash
-  (requested name "gemini-4-hydrogen" is mapped here; set GEMINI_MODEL to override)
+Primary model: gemini-3.8-flash (replaces deprecated gemini-2.0-flash;
+  set GEMINI_MODEL to override)
 
 Fallback / low-cost: Ollama local models via OpenAI-compatible API.
 
 Usage in notebooks:
-    from llm_config import get_client, MODEL, PROVIDER
+    from llm_config import get_client, MODEL, PROVIDER, chat
 """
 
 from __future__ import annotations
@@ -20,7 +20,7 @@ from getpass import getpass
 # ---------------------------------------------------------------------------
 PROVIDER = os.environ.get("LMS_PROVIDER", "gemini").lower()
 
-# Primary Gemini model (change if your account uses a different id)
+# Primary Gemini model (updated from deprecated gemini-2.0-flash)
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 
 # Ollama model (must be pulled locally: ollama pull llama3.2)
@@ -42,7 +42,7 @@ def get_client():
     """
     Return an OpenAI-compatible client.
 
-    - gemini: uses Google's OpenAI-compatible endpoint (or google-genai if preferred)
+    - gemini: uses Google's OpenAI-compatible endpoint with GEMINI_MODEL
     - ollama: local OpenAI-compatible server
     - openai: standard OpenAI API
     """
