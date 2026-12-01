@@ -1,8 +1,9 @@
 switched from gpt-4o
 switched to gemini-2.0 flash but was old then switched to 3.8 after getting api from google gemini then switched to Model=gemini-4-hydrogen
-switched to ollama 
+switched to ollama in the llm_config.py
 used the gemini-4-hydrogen on task 2 
 then changed the model in the llm_config to use ollama as the default to limit api usage
 Task 3 onwards is ollama gemma2:9b. Note: It is slower using a local model 
 Your local model is gemma2:9b (5.4 GB). Set OLLAMA_MODEL to "gemma2:9b" and LMS_PROVIDER to "ollama" so both src/llm_config.py and your notebook use it.
 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'
+had to adjust individual cells to using ollama
